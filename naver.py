@@ -59,7 +59,9 @@ SKIP_TITLE_PATTERNS = [
     r"^\s*[\[［]\s*BGM\s*[\]］]",
     r"^\s*[\[［]\s*만기\s*[\]］]",
     r"^\s*[\[［]\s*업데이트PV\s*[\]］]",
-    r"^\s*[\[［]\s*주말특집\s*[\]］]"
+    r"^\s*[\[［]\s*주말특집\s*[\]］]",
+    r"^\s*[\[［]\s*족제비와토끼\s*[\]］]",
+    r"^\s*[\[［]\s*테마극장\s*[\]］]"
 ]
 
 # Chế độ NAVER_BOARD_IDS=auto: theo dõi mọi bảng có TÊN khớp INCLUDE và không khớp EXCLUDE (regex, không phân biệt hoa/thường).
